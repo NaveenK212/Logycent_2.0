@@ -1,0 +1,5 @@
+(version 1)
+# Customer point 2: 5 mm between GND copper and every power / isolated net
+(rule "GND_to_power_isolated_5mm"
+  (constraint clearance (min 5mm))
+  (condition "A.NetClass == 'GND' && B.NetClass == 'POWER_ISO'"))
