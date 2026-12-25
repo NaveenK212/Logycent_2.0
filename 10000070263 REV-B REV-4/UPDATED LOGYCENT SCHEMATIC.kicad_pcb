@@ -45180,7 +45180,7 @@
 		)
 	)
 	(gr_text "J22.2"
-		(at 212 178 270)
+		(at 211.98 177.05 270)
 		(layer "F.SilkS")
 		(uuid "3cad743a-b6c7-4005-8bac-24a84826be66")
 		(effects
@@ -45232,7 +45232,7 @@
 		)
 	)
 	(gr_text "J22.3"
-		(at 215 178 270)
+		(at 214.99 177.31 270)
 		(layer "F.SilkS")
 		(uuid "4261d416-cc35-40ca-ad7b-7cfe3d701bbe")
 		(effects
@@ -46298,7 +46298,7 @@
 		)
 	)
 	(gr_text "J22.1"
-		(at 209 178 270)
+		(at 209.11 177.05 270)
 		(layer "F.SilkS")
 		(uuid "a3316ba5-9db5-4ef3-9ab0-98eb6456a295")
 		(effects
